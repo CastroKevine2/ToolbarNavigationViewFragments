@@ -2,7 +2,7 @@
     <string name="app_name">Mi App UTEQ</string>
 
     <!-- Cabecera del menú lateral (nav_header.xml) -->
-    <string name="usuario_cabecera">Cristian</string>
+    <string name="usuario_cabecera">Castro Kevin</string>
 
     <!-- Opciones del drawer (drawer_menu.xml) y etiquetas de destino (nav_graph.xml) -->
     <string name="menu_inicio">Inicio</string>

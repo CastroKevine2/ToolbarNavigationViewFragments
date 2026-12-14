@@ -87,7 +87,7 @@ app/src/main/
   cabecera UTEQ del panel también (nada queda oculto tras el reloj).
 - **`nav_header.xml` (`app:headerLayout`) + `CircleImageView` (`app:civ_border_*`) →**
   inflado automático por el `NavigationView`. *Visible:* cabecera con fondo UTEQ, foto
-  circular y el nombre «Cristian».
+  circular y el nombre «Castro Kevin».
 - **`toolbar_menu.xml` → `toolbar.inflateMenu(R.menu.toolbar_menu)` +
   `setOnMenuItemClickListener`** – acciones del desbordamiento. *Visible:* «Información»
   muestra el Toast *«Mi App»*; «Menú dinámico» abre la demo del sílabo.
@@ -110,7 +110,7 @@ compilada desde este código. Verificación semántica adicional con `uiautomato
 
 ### 2. Abrir menú ☰ → cabecera, iconos y opción actual resaltada
 
-![Menú lateral abierto: cabecera UTEQ con foto y nombre Cristian, e Inicio, Clientes, Productos, Noticias UTEQ, Revistas UTEQ, Videos UTEQ y TikTok UTEQ](docs/capturas/02_drawer_abierto.png)
+![Menú lateral abierto: cabecera UTEQ con foto y nombre Castro Kevin, e Inicio, Clientes, Productos, Noticias UTEQ, Revistas UTEQ, Videos UTEQ y TikTok UTEQ](docs/capturas/02_drawer_abierto.png)
 
 *`drawer_menu.xml` + `headerLayout="@layout/nav_header"` – los siete destinos con icono,
 «Inicio» resaltado. La cabecera comienza debajo de la barra de estado (insets).*
@@ -200,7 +200,8 @@ que el primer **Atrás** retira `Fragment1` y el segundo sale de la actividad.
 
 ## Verificación realizada
 
-- **Compilación:** `gradlew assembleDebug` → `BUILD SUCCESSFUL` (APK 7 993 522 bytes).
+- **Compilación:** `gradlew assembleDebug` → `BUILD SUCCESSFUL` (APK de depuración:
+  `app/build/outputs/apk/debug/app-debug.apk`, 9 338 864 bytes).
 - **Flujo completo** recorrido en el emulador con capturas de las 10 situaciones anteriores;
   estado de cada paso registrado con `uiautomator dump` (textos, descripciones de
   accesibilidad y `checked` de los ítems del panel).
