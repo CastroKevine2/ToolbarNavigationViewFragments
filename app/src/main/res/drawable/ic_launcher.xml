@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Icono de la aplicación: cuadrado verde con el menú lateral (hamburguesa). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <path
+        android:fillColor="#2E7D32"
+        android:pathData="M10,4H38A6,6 0,0 1,44,10V38A6,6 0,0 1,38,44H10A6,6 0,0 1,4,38V10A6,6 0,0 1,10,4Z" />
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M12,16H36V19H12V16Z" />
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M12,22.5H36V25.5H12V22.5Z" />
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M12,29H36V32H12V29Z" />
+</vector>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Diapositiva 5: sin ActionBar para evitar dos barras superiores;
+         la barra visible es el MaterialToolbar definido en activity_main.xml. -->
+    <style
+        name="Theme.MiApp"
+        parent="Theme.Material3.DayNight.NoActionBar" />
+</resources>

@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Diapositivas 13 y 14: destinos, acción y pantalla inicial.
+     Los siete primeros son destinos principales; Detalle es secundario. -->
+<navigation
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/homeFragment">
+
+    <fragment
+        android:id="@+id/homeFragment"
+        android:name="ec.edu.uteq.tema8.HomeFragment"
+        android:label="@string/menu_inicio" />
+
+    <fragment
+        android:id="@+id/clientesFragment"
+        android:name="ec.edu.uteq.tema8.ClientesFragment"
+        android:label="@string/menu_clientes">
+        <action
+            android:id="@+id/action_clientes_to_detalle"
+            app:destination="@id/detalleFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/productosFragment"
+        android:name="ec.edu.uteq.tema8.ProductosFragment"
+        android:label="@string/menu_productos" />
+
+    <fragment
+        android:id="@+id/noticiasFragment"
+        android:name="ec.edu.uteq.tema8.NoticiasFragment"
+        android:label="@string/menu_noticias" />
+
+    <fragment
+        android:id="@+id/revistasFragment"
+        android:name="ec.edu.uteq.tema8.RevistasFragment"
+        android:label="@string/menu_revistas" />
+
+    <fragment
+        android:id="@+id/videosFragment"
+        android:name="ec.edu.uteq.tema8.VideosFragment"
+        android:label="@string/menu_videos" />
+
+    <fragment
+        android:id="@+id/tiktokFragment"
+        android:name="ec.edu.uteq.tema8.TikTokFragment"
+        android:label="@string/menu_tiktok" />
+
+    <fragment
+        android:id="@+id/detalleFragment"
+        android:name="ec.edu.uteq.tema8.DetalleFragment"
+        android:label="@string/destino_detalle" />
+
+</navigation>

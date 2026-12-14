@@ -1,0 +1,38 @@
+<resources>
+    <string name="app_name">Mi App UTEQ</string>
+
+    <!-- Cabecera del menú lateral (nav_header.xml) -->
+    <string name="usuario_cabecera">Cristian</string>
+
+    <!-- Opciones del drawer (drawer_menu.xml) y etiquetas de destino (nav_graph.xml) -->
+    <string name="menu_inicio">Inicio</string>
+    <string name="menu_clientes">Clientes</string>
+    <string name="menu_productos">Productos</string>
+    <string name="menu_noticias">Noticias UTEQ</string>
+    <string name="menu_revistas">Revistas UTEQ</string>
+    <string name="menu_videos">Videos UTEQ</string>
+    <string name="menu_tiktok">TikTok UTEQ</string>
+    <string name="destino_detalle">Detalle del cliente</string>
+
+    <!-- Contenido centrado de cada fragment -->
+    <string name="contenido_inicio">INICIO</string>
+    <string name="contenido_clientes">CLIENTES</string>
+    <string name="contenido_productos">PRODUCTOS</string>
+    <string name="contenido_noticias">NOTICIAS UTEQ</string>
+    <string name="contenido_revistas">REVISTAS UTEQ</string>
+    <string name="contenido_videos">VIDEOS UTEQ</string>
+    <string name="contenido_tiktok">TIKTOK UTEQ</string>
+    <string name="contenido_detalle">Detalle del Cliente</string>
+    <string name="ver_detalles">Ver Detalles</string>
+
+    <!-- Acciones del menú de la toolbar (toolbar_menu.xml) -->
+    <string name="action_info">Información</string>
+    <string name="action_dinamico">Menú dinámico</string>
+
+    <!-- Demo del sílabo: generación del menú dinámico NavigationView -->
+    <string name="demo_toolbar_title">App UTEQ</string>
+    <string name="demo_fragmento_inicial">Fragmento 1</string>
+    <string name="contenido_item">Contenido del Item %1$d</string>
+    <string name="nav_abrir">Abrir menú</string>
+    <string name="nav_cerrar">Cerrar menú</string>
+</resources>
